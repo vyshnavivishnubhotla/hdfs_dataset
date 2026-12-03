@@ -98,24 +98,32 @@ Model Workflow
 
 Model Evaluation Results
 
+The Isolation Forest model was evaluated using a separate test dataset containing 1,588 HDFS blocks.
+
 Metric	Result
-Accuracy	80%
+Accuracy	80.86%
 Normal Precision	98%
-Normal Recall	81%
-Anomaly Precision	10%
-Anomaly Recall	51%
-Anomaly F1-score	17%
+Normal Recall	82%
+Anomaly Precision	11%
+Anomaly Recall	56%
+Anomaly F1-score	19%
 
 Confusion Matrix Results
 
 Metric	Count
-True Negative (TN)	1,237
-False Positive (FP)	288
-False Negative (FN)	31
-True Positive (TP)	32
+True Negative (TN)	1,249
+False Positive (FP)	276
+False Negative (FN)	28
+True Positive (TP)	35
 
 Confusion Matrix Visualization
 
 Conclusion
 
-The Isolation Forest model successfully identifies some anomalous HDFS blocks. The evaluation highlights opportunities to improve anomaly detection, particularly by reducing false positives and increasing anomaly detection precision.
+The Isolation Forest model was successfully trained and evaluated on HDFS log data to identify anomalous blocks.
+
+The model achieved 80.86% accuracy on the test dataset and successfully detected 35 out of 63 actual anomalies.
+
+The evaluation also revealed opportunities for improvement, particularly in reducing false positives and improving anomaly detection precision.
+
+This project demonstrates how machine learning techniques can be applied to log analysis and anomaly detection in distributed systems.
