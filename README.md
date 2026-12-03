@@ -77,3 +77,45 @@ Conclusion
 This project demonstrates how Python-based log analysis can help explore large-scale HDFS logs, identify anomalous records, and visualize patterns that may help with understanding distributed system behaviour.
 
 Project Focus: HDFS Log Analysis | Anomaly Detection | Python | Data Visualization.
+
+
+
+
+
+Machine Learning - Anomaly Detection
+
+The project uses the Isolation Forest algorithm to identify anomalous HDFS blocks.
+
+Model Workflow
+
+1. Extract Block IDs from HDFS log records.
+2. Aggregate log records into block-level features.
+3. Prepare numerical features for machine learning.
+4. Split the dataset into 80% training and 20% testing data.
+5. Train the Isolation Forest model.
+6. Generate normal and anomaly predictions.
+7. Evaluate the model using a confusion matrix and classification report.
+
+Model Evaluation Results
+
+Metric	Result
+Accuracy	80%
+Normal Precision	98%
+Normal Recall	81%
+Anomaly Precision	10%
+Anomaly Recall	51%
+Anomaly F1-score	17%
+
+Confusion Matrix Results
+
+Metric	Count
+True Negative (TN)	1,237
+False Positive (FP)	288
+False Negative (FN)	31
+True Positive (TP)	32
+
+Confusion Matrix Visualization
+
+Conclusion
+
+The Isolation Forest model successfully identifies some anomalous HDFS blocks. The evaluation highlights opportunities to improve anomaly detection, particularly by reducing false positives and increasing anomaly detection precision.
